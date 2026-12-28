@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AlgoFalgo/propertylabs",
+  "title": "PropertyLabs",
+  "description": "Public building permits, property assessments, parcels and development intelligence.",
+  "version": "0.2.0",
+  "websiteUrl": "https://propertylabs.org",
+  "icons": [
+    {
+      "src": "https://propertylabs.org/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://propertylabs.org/mcp"
+    }
+  ]
+}
